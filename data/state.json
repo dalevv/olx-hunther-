@@ -1,0 +1,21 @@
+{
+ "started": true,
+ "chat_id": null,
+ "tg_offset": 0,
+ "paused": false,
+ "seen": [],
+ "history": {},
+ "sent": {},
+ "feedback": [],
+ "cat_bias": {},
+ "word_weights": {},
+ "boost_words": [],
+ "ignore_words": [],
+ "day": "2026-12-04",
+ "sent_today": 0,
+ "stock": [],
+ "tracking": {},
+ "sell_days": {},
+ "fail_runs": 1,
+ "warned_fail": false
+}
