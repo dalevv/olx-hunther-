@@ -16,6 +16,6 @@
  "stock": [],
  "tracking": {},
  "sell_days": {},
- "fail_runs": 1,
+ "fail_runs": 2,
  "warned_fail": false
 }
