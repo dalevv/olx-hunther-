@@ -1,0 +1,406 @@
+{
+ "my_city": "Бургас",
+ "my_region": "Бургас",
+ "max_notifications_per_day": 12,
+ "min_score": 15,
+ "min_listings_for_normal_price": 6,
+ "pause_between_searches_seconds": 2.5,
+ "max_price_eur": 1500,
+ "_note_categories": "type: flip / collect / both / other. flip_ease 0-10 = how easy it is to resell. queries = what is searched on OLX. match = how a listing title is recognised (regex, lower case). model = optional regex that splits prices by model, e.g. Switch Lite vs OLED.",
+ "categories": [
+  {
+   "key": "switch2",
+   "label": "Nintendo Switch 2",
+   "type": "flip",
+   "flip_ease": 10,
+   "min_price": 150,
+   "queries": [
+    "nintendo switch 2",
+    "switch 2"
+   ],
+   "match": "switch\\s*2|суич\\s*2"
+  },
+  {
+   "key": "switch",
+   "label": "Nintendo Switch",
+   "type": "flip",
+   "flip_ease": 9,
+   "min_price": 60,
+   "queries": [
+    "nintendo switch",
+    "switch oled",
+    "switch lite"
+   ],
+   "match": "switch|суич",
+   "model": "(oled|lite)"
+  },
+  {
+   "key": "wiiu",
+   "label": "Wii U",
+   "type": "both",
+   "flip_ease": 4,
+   "min_price": 30,
+   "queries": [
+    "wii u"
+   ],
+   "match": "wii\\s*u\\b"
+  },
+  {
+   "key": "wii",
+   "label": "Nintendo Wii",
+   "type": "collect",
+   "flip_ease": 5,
+   "min_price": 20,
+   "queries": [
+    "nintendo wii"
+   ],
+   "match": "\\bwii\\b"
+  },
+  {
+   "key": "gamecube",
+   "label": "GameCube",
+   "type": "collect",
+   "flip_ease": 6,
+   "min_price": 30,
+   "queries": [
+    "gamecube"
+   ],
+   "match": "game\\s*cube"
+  },
+  {
+   "key": "retro_nintendo",
+   "label": "Retro Nintendo (NES/SNES/N64)",
+   "type": "collect",
+   "flip_ease": 6,
+   "min_price": 20,
+   "queries": [
+    "nintendo 64",
+    "super nintendo",
+    "nintendo nes"
+   ],
+   "match": "n64|nintendo\\s*64|snes|super\\s*nintendo|\\bnes\\b|famicom",
+   "model": "(n64|64|snes|super|nes|famicom)"
+  },
+  {
+   "key": "gameboy",
+   "label": "Game Boy",
+   "type": "both",
+   "flip_ease": 7,
+   "min_price": 15,
+   "queries": [
+    "game boy",
+    "gameboy"
+   ],
+   "match": "game\\s*boy|геймбой",
+   "model": "(advance sp|advance|color|pocket|micro)"
+  },
+  {
+   "key": "ds",
+   "label": "Nintendo DS / 3DS",
+   "type": "flip",
+   "flip_ease": 7,
+   "min_price": 20,
+   "queries": [
+    "nintendo 3ds",
+    "nintendo ds",
+    "2ds"
+   ],
+   "match": "\\b[23]?ds\\b|3ds|2ds|dsi|ds\\s*lite",
+   "model": "(new\\s*3ds|3ds|2ds|dsi|lite)"
+  },
+  {
+   "key": "ps_portal",
+   "label": "PlayStation Portal",
+   "type": "flip",
+   "flip_ease": 6,
+   "min_price": 80,
+   "queries": [
+    "playstation portal",
+    "ps portal"
+   ],
+   "match": "portal"
+  },
+  {
+   "key": "ps5",
+   "label": "PlayStation 5",
+   "type": "flip",
+   "flip_ease": 10,
+   "min_price": 150,
+   "queries": [
+    "ps5",
+    "playstation 5"
+   ],
+   "match": "ps\\s*5|playstation\\s*5|плейстейшън\\s*5|пс\\s*5",
+   "model": "(pro|digital|slim)"
+  },
+  {
+   "key": "ps4",
+   "label": "PlayStation 4",
+   "type": "flip",
+   "flip_ease": 8,
+   "min_price": 60,
+   "queries": [
+    "ps4",
+    "playstation 4"
+   ],
+   "match": "ps\\s*4|playstation\\s*4|плейстейшън\\s*4|пс\\s*4",
+   "model": "(pro|slim)"
+  },
+  {
+   "key": "ps3",
+   "label": "PlayStation 3",
+   "type": "both",
+   "flip_ease": 5,
+   "min_price": 30,
+   "queries": [
+    "ps3",
+    "playstation 3"
+   ],
+   "match": "ps\\s*3|playstation\\s*3|плейстейшън\\s*3|пс\\s*3",
+   "model": "(super\\s*slim|slim)"
+  },
+  {
+   "key": "ps2",
+   "label": "PlayStation 2",
+   "type": "collect",
+   "flip_ease": 5,
+   "min_price": 20,
+   "queries": [
+    "ps2",
+    "playstation 2"
+   ],
+   "match": "ps\\s*2|playstation\\s*2|плейстейшън\\s*2|пс\\s*2",
+   "model": "(slim)"
+  },
+  {
+   "key": "ps1",
+   "label": "PlayStation 1",
+   "type": "collect",
+   "flip_ease": 4,
+   "min_price": 15,
+   "queries": [
+    "ps1",
+    "playstation 1",
+    "psone"
+   ],
+   "match": "ps\\s*1\\b|ps\\s*one|psone|playstation\\s*1\\b|плейстейшън\\s*1\\b"
+  },
+  {
+   "key": "psp",
+   "label": "PSP",
+   "type": "both",
+   "flip_ease": 7,
+   "min_price": 20,
+   "queries": [
+    "psp"
+   ],
+   "match": "\\bpsp|playstation\\s*portable",
+   "model": "\\b(go|street|e100[04]|[123]00[04])\\b"
+  },
+  {
+   "key": "vita",
+   "label": "PS Vita",
+   "type": "flip",
+   "flip_ease": 7,
+   "min_price": 40,
+   "queries": [
+    "ps vita"
+   ],
+   "match": "vita"
+  },
+  {
+   "key": "xbox_series",
+   "label": "Xbox Series X/S",
+   "type": "flip",
+   "flip_ease": 8,
+   "min_price": 120,
+   "queries": [
+    "xbox series"
+   ],
+   "match": "series\\s*[xs]\\b",
+   "model": "series\\s*([xs])"
+  },
+  {
+   "key": "xbox_one",
+   "label": "Xbox One",
+   "type": "flip",
+   "flip_ease": 5,
+   "min_price": 50,
+   "queries": [
+    "xbox one"
+   ],
+   "match": "xbox\\s*one",
+   "model": "(one\\s*x|one\\s*s)"
+  },
+  {
+   "key": "xbox_old",
+   "label": "Xbox 360 / original Xbox",
+   "type": "both",
+   "flip_ease": 3,
+   "min_price": 20,
+   "queries": [
+    "xbox 360",
+    "xbox classic"
+   ],
+   "match": "xbox\\s*360|xbox\\s*classic|original\\s*xbox",
+   "model": "(360|classic|original)"
+  },
+  {
+   "key": "pc_handheld",
+   "label": "Steam Deck / ROG Ally",
+   "type": "flip",
+   "flip_ease": 8,
+   "min_price": 150,
+   "queries": [
+    "steam deck",
+    "rog ally",
+    "legion go"
+   ],
+   "match": "steam\\s*deck|rog\\s*ally|legion\\s*go",
+   "model": "(steam|rog|legion)"
+  },
+  {
+   "key": "iphone",
+   "label": "iPhone",
+   "type": "other",
+   "flip_ease": 8,
+   "min_price": 60,
+   "queries": [
+    "iphone"
+   ],
+   "match": "iphone|айфон",
+   "model": "(?:iphone|айфон)\\s*(\\d{1,2}\\s*(?:pro\\s*max|pro|plus|mini)?)"
+  },
+  {
+   "key": "galaxy",
+   "label": "Samsung Galaxy S",
+   "type": "other",
+   "flip_ease": 6,
+   "min_price": 60,
+   "queries": [
+    "samsung galaxy s"
+   ],
+   "match": "galaxy\\s*s\\d",
+   "model": "galaxy\\s*(s\\d{1,2}\\s*(?:ultra|plus|\\+|fe)?)"
+  },
+  {
+   "key": "action_cam",
+   "label": "Action camera (GoPro/DJI/Insta360)",
+   "type": "other",
+   "flip_ease": 7,
+   "min_price": 40,
+   "queries": [
+    "gopro",
+    "dji osmo",
+    "insta360"
+   ],
+   "match": "gopro|osmo|insta\\s*360",
+   "model": "(hero\\s*\\d{1,2}|osmo\\s*action\\s*\\d|osmo\\s*pocket\\s*\\d?|x\\d|one\\s*rs)"
+  },
+  {
+   "key": "drone",
+   "label": "DJI drone",
+   "type": "other",
+   "flip_ease": 7,
+   "min_price": 100,
+   "queries": [
+    "dji mini",
+    "dji air",
+    "dji mavic"
+   ],
+   "match": "dji\\s*(mini|air|mavic|avata)",
+   "model": "((?:mini|air|mavic|avata)\\s*\\d?\\s*(?:pro)?)"
+  },
+  {
+   "key": "vr",
+   "label": "Meta Quest VR",
+   "type": "other",
+   "flip_ease": 6,
+   "min_price": 80,
+   "queries": [
+    "meta quest",
+    "oculus quest"
+   ],
+   "match": "quest\\s*\\d|quest\\s*pro",
+   "model": "quest\\s*(\\d|pro)"
+  },
+  {
+   "key": "macbook",
+   "label": "MacBook",
+   "type": "other",
+   "flip_ease": 8,
+   "min_price": 150,
+   "queries": [
+    "macbook air",
+    "macbook pro"
+   ],
+   "match": "macbook",
+   "model": "((?:air|pro)\\s*(?:m\\d)?)"
+  },
+  {
+   "key": "jbl",
+   "label": "JBL speaker",
+   "type": "other",
+   "flip_ease": 6,
+   "min_price": 25,
+   "queries": [
+    "jbl charge",
+    "jbl flip",
+    "jbl partybox",
+    "jbl boombox"
+   ],
+   "match": "\\bjbl\\b",
+   "model": "((?:charge|flip|xtreme|boombox|partybox|go|clip)\\s*\\d{0,3})"
+  },
+  {
+   "key": "ipad",
+   "label": "iPad",
+   "type": "other",
+   "flip_ease": 7,
+   "min_price": 60,
+   "queries": [
+    "ipad"
+   ],
+   "match": "\\bipad",
+   "model": "ipad\\s*((?:pro|air|mini)?\\s*\\d{0,2})"
+  },
+  {
+   "key": "apple_watch",
+   "label": "Apple Watch",
+   "type": "other",
+   "flip_ease": 6,
+   "min_price": 50,
+   "queries": [
+    "apple watch"
+   ],
+   "match": "apple\\s*watch",
+   "model": "((?:series|ultra|se)\\s*\\d{0,2})"
+  }
+ ],
+ "skip_words": "за части|блокиран|blocked|icloud lock|заключен|само кутия|празна кутия|box only|реплика|replica",
+ "accessory_words": "^(калъф|кейс|зарядно|кабел|джойстик|контролер|дръжк|протектор|стойка|скин|стикер|чанта|диск|карта|памет|батерия|дисплей|екран|корпус)|игра за|игри за|калъф за|кейс за|зарядно за|кабел за|джойстик за|контролер за|за ps|for ps|case for|charger|charging",
+ "bundle_words": "игри|игра|games|джойстик|контролер|controller|комплект|гаранция|с кутия|пълен",
+ "skip_title_words": "счупен|не работи|неработещ|повреден|дефект|кутия от|копие|fake|търся|купувам|изкупувам|изкупуване|бартер|за ремонт|ремонт на|сервиз|под наем|наем",
+ "_note_targets": "Your own 'I would buy at this price or less' prices, per model (category:model). Price after expected haggling at or under target = big bonus. Also used for rare items with no price history.",
+ "targets": {
+  "switch2:std": 360,
+  "switch:std": 110,
+  "switch:oled": 220,
+  "switch:lite": 90,
+  "psp:go": 130,
+  "ds:new 3ds": 150,
+  "ds:3ds": 110,
+  "ps2:std": 40,
+  "ps2:slim": 40
+ },
+ "junk_games": "fifa|\\bfc\\s*\\d\\d|\\bnba|2k\\d\\d|\\bpes\\b|efootball|madden|just dance",
+ "haggle_my_city": 0.82,
+ "haggle_elsewhere": 0.93,
+ "_note_money": "Profit math: resale = normal price x resale_factor, minus prep cost. Shipping is paid by the buyer.",
+ "budget_eur": 500,
+ "prep_cost_eur": 5,
+ "resale_factor": 0.95,
+ "min_profit_flip": 20,
+ "good_profit": 30,
+ "speed_checks_per_run": 8
+}
