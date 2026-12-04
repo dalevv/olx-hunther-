@@ -1,7 +1,7 @@
 {
  "started": true,
- "chat_id": null,
- "tg_offset": 0,
+ "chat_id": 5724133114,
+ "tg_offset": 217462126,
  "paused": false,
  "seen": [],
  "history": {},
@@ -16,6 +16,6 @@
  "stock": [],
  "tracking": {},
  "sell_days": {},
- "fail_runs": 5,
- "warned_fail": false
+ "fail_runs": 6,
+ "warned_fail": true
 }
